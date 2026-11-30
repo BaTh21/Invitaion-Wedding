@@ -17,7 +17,7 @@
     "framer-motion": "^14.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "react-parallax-tilt": "^1.7.361"
+    "react-parallax-tilt": "^1.7.363"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
