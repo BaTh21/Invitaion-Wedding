@@ -927,9 +927,27 @@ export default function LuxuryWeddingInvitation() {
                 តាមប្រពៃណីជាតិខ្មែរ
               </Typography>
               <SmallFloralDivider />
-              <Typography sx={{ fontFamily: '"Great Vibes",cursive', color: '#C5A880', fontSize: { xs: '3rem', md: '4.5rem' }, lineHeight: 1.2, mb: 3, display: 'block', textShadow: '2px 2px 10px rgba(0,0,0,.8)' }}>
-                Naro &amp; Muygech
+
+              <Typography
+                sx={{
+                  fontFamily: '"Moul", serif',
+                  color: '#C5A880',
+                  fontSize: {
+                    xs: '1.15rem',
+                    sm: '1.55rem',
+                    md: '2rem',
+                  },
+                  lineHeight: 1.8,
+                  mb: 3,
+                  display: 'block',
+                  textAlign: 'center',
+                  whiteSpace: 'nowrap',
+                  textShadow: '2px 2px 10px rgba(0,0,0,.8)',
+                }}
+              >
+                ម៉ុក កុលសម្បត្តិ &amp; ឡេង ស្រីនីត
               </Typography>
+
               <Typography sx={{ color: '#E8D8BD', fontSize: { xs: '.9rem', md: '1rem' }, lineHeight: 2.2, mb: 4 }}>
                 សូមគោរពអញ្ជើញ<br />
                 ឯកឧត្តម លោកជំទាវ លោក លោកស្រី<br />
@@ -954,7 +972,7 @@ export default function LuxuryWeddingInvitation() {
                     bgcolor: 'rgba(255,255,255,.05)',
                     display: 'flex', alignItems: 'center', justifyContent: 'center',
                   }}>
-                    <Box component="img" src="/images/couple-1.jpg" alt="Naro and Muygech"
+                    <Box component="img" src="/images/couple-1.jpg" alt="ម៉ុក​ កុលសម្បត្តិ & ឡេង​ ស្រីនីត"
                       onError={(event) => { event.currentTarget.style.display = 'none'; }}
                       sx={{ width: '100%', height: '100%', objectFit: 'cover', position: 'absolute', inset: 0 }} />
                     <Typography sx={{ color: 'rgba(255,255,255,.65)', position: 'relative', zIndex: 1, textShadow: '0 2px 5px #000', pointerEvents: 'none' }}>
@@ -1050,9 +1068,7 @@ export default function LuxuryWeddingInvitation() {
           <Box sx={{ textAlign: 'center', pb: 8 }}>
             <KhmerKbach size={100} />
             <SmallFloralDivider />
-            <Typography sx={{ fontFamily: '"Great Vibes",cursive', color: '#C5A880', fontSize: { xs: '2.5rem', md: '3.5rem' }, display: 'block', mb: 1 }}>
-              Naro &amp; Muygech
-            </Typography>
+
             <Typography sx={{ color: 'secondary.main', fontFamily: '"Moul",serif', fontSize: '.85rem', mb: 2 }}>
               សិរីសួស្តី និងសុភមង្គល
             </Typography>
